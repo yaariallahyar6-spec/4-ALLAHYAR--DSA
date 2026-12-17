@@ -1,0 +1,19 @@
+ASSIGNMENT 4 - GOOGLE MAPS ROAD DISTANCE INPUT WORKSHEET
+Student: Muhammad Allah yar | Roll: F24-0612
+Travel mode for every measurement: DRIVING
+Record actual route distances shown by Google Maps (km). Do not guess.
+
+1. V0 The University of Haripur -> V1 DHQ Hospital Haripur: ______ km
+2. V0 The University of Haripur -> V2 Haripur Main Bazaar: ______ km
+3. V0 The University of Haripur -> V3 Municipal Library Haripur: ______ km
+4. V0 The University of Haripur -> V4 Civil Hospital Haripur: ______ km
+5. V0 The University of Haripur -> V5 Women and Children Hospital Haripur: ______ km
+6. V0 The University of Haripur -> V6 Committee Chowk Haripur: ______ km
+7. V1 DHQ Hospital Haripur -> V2 Haripur Main Bazaar: ______ km
+8. V1 DHQ Hospital Haripur -> V5 Women and Children Hospital Haripur: ______ km
+9. V2 Haripur Main Bazaar -> V3 Municipal Library Haripur: ______ km
+10. V2 Haripur Main Bazaar -> V4 Civil Hospital Haripur: ______ km
+11. V3 Municipal Library Haripur -> V6 Committee Chowk Haripur: ______ km
+12. V4 Civil Hospital Haripur -> V5 Women and Children Hospital Haripur: ______ km
+
+Take at least three original full-screen Google Maps screenshots for three different pairs.
